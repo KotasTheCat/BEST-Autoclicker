@@ -7,6 +7,7 @@ I created this auto-clicker for everyone who’s tired of weird, half-baked vari
 
 <img width="457" height="667" alt="изображение" src="https://github.com/user-attachments/assets/5273fd8f-9e7c-47c4-b0fd-ced642b07d86" />
 
+<img width="444" height="652" alt="изображение" src="https://github.com/user-attachments/assets/66f3e2b5-dda8-42ba-b118-c0ab5539e1e8" />
 
 ## source code (`autoclicker.py`)
 
