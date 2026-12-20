@@ -7,7 +7,7 @@ I created this auto-clicker for everyone who’s tired of weird, half-baked vari
 
 
 
-## Код программы (`autoclicker.py`)
+## source code (`autoclicker.py`)
 
 ```python
 import ctypes
