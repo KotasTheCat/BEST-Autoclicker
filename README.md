@@ -1,5 +1,12 @@
 # AutoClicker
 
+
+## Message
+
+I created this auto-clicker for everyone who’s tired of weird, half-baked variants or websites where the auto-clickers look sketchy.
+
+
+
 ## Код программы (`autoclicker.py`)
 
 ```python
